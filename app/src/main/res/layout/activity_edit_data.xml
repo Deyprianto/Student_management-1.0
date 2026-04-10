@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EditData"
+    android:orientation="vertical"
+    android:layout_marginStart="15dp"
+    android:layout_marginEnd="15dp"
+    android:layout_marginTop="80dp"
+    android:background="@drawable/simplebox">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:orientation="horizontal"
+        >
+
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="100dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/hat"
+            android:scaleType="centerCrop"
+            />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#8F171616"
+            android:text="Edit Student" />
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            />
+
+
+     <!--   <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="X"
+            android:textSize="35sp"
+            android:gravity="center"
+            android:layout_marginEnd="20dp"
+            android:textColor="#8F171616"
+            android:textStyle="bold"
+            />  -->
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal">
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#8F171616"
+            android:text="Name "
+            android:layout_marginStart="10dp"
+            />
+
+        <EditText
+           android:id="@+id/upName"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:inputType="text"
+            android:background="@drawable/enter_box"
+            android:hint="loading..."
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            />
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal">
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#8F171616"
+            android:text="ID        "
+            android:layout_marginStart="10dp"
+            />
+
+        <EditText
+            android:id="@+id/upID"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:inputType="text"
+            android:background="@drawable/enter_box"
+            android:hint="loading."
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            />
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal">
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#8F171616"
+            android:text="Age     "
+            android:layout_marginStart="10dp"
+            />
+
+        <EditText
+            android:id="@+id/upAge"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:inputType="number"
+            android:background="@drawable/enter_box"
+            android:hint="loading..."
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            />
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal">
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#8F171616"
+            android:text="CGPA  "
+            android:layout_marginStart="10dp"
+            />
+
+        <EditText
+            android:id="@+id/upCGPA"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:inputType="numberDecimal"
+            android:background="@drawable/enter_box"
+            android:hint="loading..."
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            />
+
+
+    </LinearLayout>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:weightSum="12"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="20dp"
+        >
+    <!--    -->
+
+        <TextView
+            android:id="@+id/deleteBtn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="3"
+            android:background="@drawable/deletebtn"
+            android:gravity="center"
+            android:text="Delete"
+            android:textColor="#fff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginStart="10dp"/>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2.5"
+            />
+
+
+
+        <TextView
+            android:id="@+id/btnCancle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="3"
+            android:textSize="14sp"
+            android:textColor="#C8272323"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/enter_box"
+            android:layout_marginEnd="10dp"
+            android:text="Cancle"
+            />
+
+
+        <TextView
+            android:id="@+id/upBtn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="3"
+            android:background="@drawable/button_add"
+            android:gravity="center"
+            android:text="Update"
+            android:textColor="#fff"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

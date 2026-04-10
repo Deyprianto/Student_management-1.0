@@ -1,0 +1,74 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_margin="10dp"
+    android:padding="10dp"
+    android:gravity="center_vertical">
+
+    <!-- Image -->
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/avatar"/>
+
+    <!-- Text Section (takes remaining space) -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="10dp">
+
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dhiraj Dhar"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#8B171616"/>
+
+        <TextView
+            android:id="@+id/tvId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="232-134-019"
+            android:textSize="14sp"
+            android:textColor="#8F171616"/>
+    </LinearLayout>
+
+
+
+    <TextView
+        android:id="@+id/tvCG"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/cancle_design"
+        android:text="4.00"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#8F171616"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="7dp"
+        android:paddingBottom="7dp"
+        android:layout_marginEnd="7dp"/>
+    <!-- Edit Button -->
+    <TextView
+        android:id="@+id/btnEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/ediitbtn"
+        android:text="Edit"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#8F171616"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="7dp"
+        android:paddingBottom="7dp"/>
+
+</LinearLayout>
