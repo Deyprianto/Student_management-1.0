@@ -40,8 +40,9 @@ public class MainActivity extends AppCompatActivity {
     ArrayList<HashMap<String,String>> arrayList = new ArrayList<>();
     MyAdapter myAdapter;
     ProgressBar progressBar;
-    EditText edSearch;
+   // EditText edSearch;
     public int size = 0;
+    TextView btnSearch;
 
 
 
@@ -60,8 +61,7 @@ public class MainActivity extends AppCompatActivity {
         listView = findViewById(R.id.listView);
         progressBar = findViewById(R.id.progressBar);
         studentNumber = findViewById(R.id.studentNumber);
-        edSearch = findViewById(R.id.edSearch);
-
+        btnSearch = findViewById(R.id.btnSearch);
 
          myAdapter = new MyAdapter();
         listView.setAdapter(myAdapter);
@@ -71,6 +71,14 @@ public class MainActivity extends AppCompatActivity {
         readData();
 
        // studentNumber.setText(String.valueOf(size));
+        btnSearch.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent myIntent = new Intent(MainActivity.this, SearchStudent.class);
+                startActivity(myIntent);
+            }
+        });
+
 
         btnAdd.setOnClickListener(new View.OnClickListener() {
             @Override
